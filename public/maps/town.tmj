@@ -1,0 +1,114 @@
+{
+  "compressionlevel": -1,
+  "height": 24,
+  "infinite": false,
+  "layers": [
+    {
+      "draworder": "topdown",
+      "id": 1,
+      "name": "Locations",
+      "objects": [
+        {
+          "height": 66,
+          "id": 1,
+          "name": "apartment",
+          "properties": [{ "name": "label", "type": "string", "value": "Apartment" }],
+          "rotation": 0,
+          "type": "location",
+          "visible": true,
+          "width": 92,
+          "x": 94,
+          "y": 72
+        },
+        {
+          "height": 64,
+          "id": 2,
+          "name": "supermarket",
+          "properties": [{ "name": "label", "type": "string", "value": "Supermarket" }],
+          "rotation": 0,
+          "type": "location",
+          "visible": true,
+          "width": 96,
+          "x": 368,
+          "y": 72
+        },
+        {
+          "height": 68,
+          "id": 3,
+          "name": "bank",
+          "properties": [{ "name": "label", "type": "string", "value": "Bank" }],
+          "rotation": 0,
+          "type": "location",
+          "visible": true,
+          "width": 78,
+          "x": 502,
+          "y": 84
+        },
+        {
+          "height": 70,
+          "id": 4,
+          "name": "workplace",
+          "properties": [{ "name": "label", "type": "string", "value": "Workplace" }],
+          "rotation": 0,
+          "type": "location",
+          "visible": true,
+          "width": 104,
+          "x": 62,
+          "y": 245
+        },
+        {
+          "height": 62,
+          "id": 5,
+          "name": "shopping",
+          "properties": [{ "name": "label", "type": "string", "value": "Shopping Centre" }],
+          "rotation": 0,
+          "type": "location",
+          "visible": true,
+          "width": 112,
+          "x": 188,
+          "y": 254
+        },
+        {
+          "height": 70,
+          "id": 6,
+          "name": "university",
+          "properties": [{ "name": "label", "type": "string", "value": "University" }],
+          "rotation": 0,
+          "type": "location",
+          "visible": true,
+          "width": 104,
+          "x": 354,
+          "y": 244
+        },
+        {
+          "height": 54,
+          "id": 7,
+          "name": "cafe",
+          "properties": [{ "name": "label", "type": "string", "value": "Park & Cafe" }],
+          "rotation": 0,
+          "type": "location",
+          "visible": true,
+          "width": 76,
+          "x": 530,
+          "y": 290
+        }
+      ],
+      "opacity": 1,
+      "type": "objectgroup",
+      "visible": true,
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "nextlayerid": 2,
+  "nextobjectid": 8,
+  "orientation": "orthogonal",
+  "renderorder": "right-down",
+  "tiledversion": "1.11.2",
+  "tileheight": 16,
+  "tilesets": [],
+  "tilewidth": 16,
+  "type": "map",
+  "version": "1.10",
+  "width": 40
+}

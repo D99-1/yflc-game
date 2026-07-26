@@ -1,0 +1,310 @@
+[
+  {
+    "id": "laptop-fan",
+    "category": "Something broke",
+    "title": "The laptop fan sounds like a lawnmower.",
+    "body": "It still works—for now. Your next roster is posted online and your course notes live on it too.",
+    "minWeek": 2,
+    "maxWeek": 6,
+    "choices": [
+      {
+        "id": "repair",
+        "label": "Book the $145 repair",
+        "consequence": "Cash −$145 · morale +1 · energy +1",
+        "effects": { "money": -145, "morale": 1, "energy": 1 }
+      },
+      {
+        "id": "borrow",
+        "label": "Borrow a mate’s old laptop",
+        "consequence": "Morale −1 · energy −1 · no cash cost",
+        "effects": { "morale": -1, "energy": -1 }
+      },
+      {
+        "id": "pay-later",
+        "label": "Replace it on pay-in-4",
+        "consequence": "Debt +$240 · morale +2",
+        "effects": { "debt": 240, "morale": 2 }
+      }
+    ]
+  },
+  {
+    "id": "birthday",
+    "category": "A good surprise",
+    "title": "A birthday card arrives with $120 inside.",
+    "body": "It is genuinely yours to use. The month has been a grind, and your friends are planning dinner.",
+    "minWeek": 2,
+    "maxWeek": 6,
+    "choices": [
+      {
+        "id": "buffer",
+        "label": "Put it all in the buffer",
+        "consequence": "Savings +$120 · cash unchanged",
+        "effects": { "savings": 120, "savingsContributions": 120 }
+      },
+      {
+        "id": "split",
+        "label": "Save half, enjoy half",
+        "consequence": "Savings +$60 · cash +$40 · morale +2",
+        "effects": { "savings": 60, "money": 40, "morale": 2, "savingsContributions": 60 }
+      },
+      {
+        "id": "spend",
+        "label": "Make it a proper night",
+        "consequence": "Cash +$35 · morale +4 · energy −1",
+        "effects": { "money": 35, "morale": 4, "energy": -1 }
+      }
+    ]
+  },
+  {
+    "id": "shift-cover",
+    "category": "Roster message",
+    "title": "Can you cover Saturday night?",
+    "body": "The shift pays well. It is also the only night everyone is free for a friend’s farewell.",
+    "minWeek": 1,
+    "repeatable": true,
+    "choices": [
+      {
+        "id": "cover",
+        "label": "Take the shift",
+        "consequence": "Cash +$190 · energy −2 · morale −2",
+        "effects": { "money": 190, "energy": -2, "morale": -2 }
+      },
+      {
+        "id": "farewell",
+        "label": "Go to the farewell",
+        "consequence": "Cash −$42 · morale +3",
+        "effects": { "money": -42, "morale": 3 }
+      },
+      {
+        "id": "quiet",
+        "label": "Decline both and reset",
+        "consequence": "Energy +3 · morale +1",
+        "effects": { "energy": 3, "morale": 1 }
+      }
+    ]
+  },
+  {
+    "id": "rent-rise",
+    "category": "Letter under the door",
+    "title": "Your rent will rise next month.",
+    "body": "The increase is legal and your lease is nearly up. Moving would cost money now but may lower the weekly pressure.",
+    "minWeek": 4,
+    "maxWeek": 7,
+    "choices": [
+      {
+        "id": "stay",
+        "label": "Stay and absorb it",
+        "consequence": "Cash −$70 · morale +1",
+        "effects": { "money": -70, "morale": 1 }
+      },
+      {
+        "id": "move",
+        "label": "Pay moving costs for a share house",
+        "consequence": "Cash −$210 · savings +$25 · energy −2",
+        "effects": { "money": -210, "savings": 25, "energy": -2, "savingsContributions": 25 }
+      },
+      {
+        "id": "negotiate",
+        "label": "Ask for a smaller increase",
+        "consequence": "Energy −1 · 50/50 outcome represented by a modest $35 cost",
+        "effects": { "money": -35, "energy": -1 }
+      }
+    ]
+  },
+  {
+    "id": "interest-rise",
+    "category": "Bank notice",
+    "title": "Variable interest rates have increased.",
+    "body": "Your debt will cost more to carry. You could attack it now, protect your cash buffer, or invest in earning more.",
+    "minWeek": 5,
+    "maxWeek": 8,
+    "choices": [
+      {
+        "id": "repay",
+        "label": "Make an extra $150 repayment",
+        "consequence": "Cash −$150 · debt −$150",
+        "effects": { "money": -150, "debt": -150, "debtPayments": 150 }
+      },
+      {
+        "id": "buffer",
+        "label": "Keep cash liquid",
+        "consequence": "Savings +$40 · morale −1",
+        "effects": { "money": -40, "savings": 40, "morale": -1, "savingsContributions": 40 }
+      },
+      {
+        "id": "course",
+        "label": "Spend $95 on a short course",
+        "consequence": "Cash −$95 · skill +2 · energy −1",
+        "effects": { "money": -95, "skill": 2, "energy": -1 }
+      }
+    ]
+  },
+  {
+    "id": "dental",
+    "category": "Health",
+    "title": "A toothache stops being ignorable.",
+    "body": "The dentist can fix it this week. Delaying is cheaper today, but it is hard to work when you cannot sleep.",
+    "minWeek": 3,
+    "maxWeek": 7,
+    "choices": [
+      {
+        "id": "dentist",
+        "label": "Pay the $180 gap",
+        "consequence": "Cash −$180 · energy +2",
+        "effects": { "money": -180, "energy": 2 }
+      },
+      {
+        "id": "savings",
+        "label": "Use the emergency buffer",
+        "consequence": "Savings −$180 · energy +2 · emergency draw",
+        "effects": { "savings": -180, "energy": 2, "emergencyDraws": 1 }
+      },
+      {
+        "id": "delay",
+        "label": "Wait until next payday",
+        "consequence": "Energy −3 · morale −1",
+        "effects": { "energy": -3, "morale": -1 }
+      }
+    ]
+  },
+  {
+    "id": "phone",
+    "category": "Daily infrastructure",
+    "title": "Your phone takes an unscheduled swim.",
+    "body": "You need it for shifts and banking. A repair is uncertain; a replacement means a contract; a basic used model will do less.",
+    "minWeek": 4,
+    "maxWeek": 8,
+    "choices": [
+      {
+        "id": "repair",
+        "label": "Try the $90 repair",
+        "consequence": "Cash −$90 · energy −1",
+        "effects": { "money": -90, "energy": -1 }
+      },
+      {
+        "id": "contract",
+        "label": "Take a new phone contract",
+        "consequence": "Debt +$320 · morale +2",
+        "effects": { "debt": 320, "morale": 2 }
+      },
+      {
+        "id": "used",
+        "label": "Buy a basic used phone",
+        "consequence": "Cash −$130 · morale −1",
+        "effects": { "money": -130, "morale": -1 }
+      }
+    ]
+  },
+  {
+    "id": "refund",
+    "category": "Money back",
+    "title": "An old utility account refunds you $86.",
+    "body": "It feels like free money, even though it was yours all along.",
+    "minWeek": 4,
+    "repeatable": true,
+    "choices": [
+      {
+        "id": "cash",
+        "label": "Leave it in everyday cash",
+        "consequence": "Cash +$86",
+        "effects": { "money": 86 }
+      },
+      {
+        "id": "save",
+        "label": "Move it straight to savings",
+        "consequence": "Savings +$86",
+        "effects": { "savings": 86, "savingsContributions": 86 }
+      },
+      {
+        "id": "debt",
+        "label": "Send it to the debt",
+        "consequence": "Debt −$86",
+        "effects": { "debt": -86, "debtPayments": 86 }
+      }
+    ]
+  },
+  {
+    "id": "festival",
+    "category": "The group chat",
+    "title": "Everyone is buying festival tickets.",
+    "body": "It would be a brilliant weekend. It is also exactly the amount you hoped to add to your buffer this month.",
+    "minWeek": 5,
+    "maxWeek": 8,
+    "choices": [
+      {
+        "id": "ticket",
+        "label": "Buy the ticket",
+        "consequence": "Cash −$165 · morale +4",
+        "effects": { "money": -165, "morale": 4 }
+      },
+      {
+        "id": "skip",
+        "label": "Skip it this time",
+        "consequence": "Morale −2 · savings +$55",
+        "effects": { "morale": -2, "money": -55, "savings": 55, "savingsContributions": 55 }
+      },
+      {
+        "id": "volunteer",
+        "label": "Volunteer for entry",
+        "consequence": "Energy −3 · morale +2 · cash −$28",
+        "effects": { "energy": -3, "morale": 2, "money": -28 }
+      }
+    ]
+  },
+  {
+    "id": "extra-hours",
+    "category": "Opportunity",
+    "title": "A supervisor role opens for six weeks.",
+    "body": "The pay is better and the experience matters. The hours collide with study and recovery time.",
+    "minWeek": 6,
+    "maxWeek": 8,
+    "choices": [
+      {
+        "id": "apply",
+        "label": "Go for it",
+        "consequence": "Cash +$220 · skill +2 · energy −3",
+        "effects": { "money": 220, "skill": 2, "energy": -3 }
+      },
+      {
+        "id": "study",
+        "label": "Protect study time",
+        "consequence": "Skill +2 · morale +1",
+        "effects": { "skill": 2, "morale": 1 }
+      },
+      {
+        "id": "hold",
+        "label": "Keep the current balance",
+        "consequence": "Energy +2 · no financial change",
+        "effects": { "energy": 2 }
+      }
+    ]
+  },
+  {
+    "id": "power-bill",
+    "category": "Utility bill",
+    "title": "The power bill is much higher than expected.",
+    "body": "A cold month and an old heater have added $96. You can pay, arrange instalments, or cut back hard.",
+    "minWeek": 2,
+    "repeatable": true,
+    "choices": [
+      {
+        "id": "pay",
+        "label": "Pay it now",
+        "consequence": "Cash −$96 · morale +1",
+        "effects": { "money": -96, "morale": 1 }
+      },
+      {
+        "id": "plan",
+        "label": "Use a payment plan",
+        "consequence": "Debt +$96 · energy +1",
+        "effects": { "debt": 96, "energy": 1 }
+      },
+      {
+        "id": "cut",
+        "label": "Cut usage and rug up",
+        "consequence": "Cash −$38 · morale −2 · energy −1",
+        "effects": { "money": -38, "morale": -2, "energy": -1 }
+      }
+    ]
+  }
+]
